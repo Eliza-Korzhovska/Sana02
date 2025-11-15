@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PointsAverage")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+269b1f144686bffd7fe8da22bbadcab183b6a054")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ff72959f1d3fa585e5d00416d688bc66393a9d6c")]
 [assembly: System.Reflection.AssemblyProductAttribute("PointsAverage")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PointsAverage")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
