@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\Acer\\source\\repos\\Sana02\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{14EF7097-D5A0-4DF3-8A1D-947F0CEC085B}|PointsAverage\\PointsAverage.csproj|c:\\users\\acer\\source\\repos\\sana02\\pointsaverage\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14EF7097-D5A0-4DF3-8A1D-947F0CEC085B}|PointsAverage\\PointsAverage.csproj|solutionrelative:pointsaverage\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{1649A1AE-5785-4F8E-99A9-C79E84B0D6B9}|QuadraticEquation\\QuadraticEquation.csproj|c:\\users\\acer\\source\\repos\\sana02\\quadraticequation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1649A1AE-5785-4F8E-99A9-C79E84B0D6B9}|QuadraticEquation\\QuadraticEquation.csproj|solutionrelative:quadraticequation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
@@ -20,10 +24,23 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\Sana02\\PointsAverage\\Program.cs",
+              "RelativeDocumentMoniker": "PointsAverage\\Program.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\Sana02\\PointsAverage\\Program.cs*",
+              "RelativeToolTip": "PointsAverage\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T15:56:23.085Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\Sana02\\QuadraticEquation\\Program.cs",
               "RelativeDocumentMoniker": "QuadraticEquation\\Program.cs",
-              "ToolTip": "C:\\Users\\Acer\\source\\repos\\Sana02\\QuadraticEquation\\Program.cs*",
-              "RelativeToolTip": "QuadraticEquation\\Program.cs*",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\Sana02\\QuadraticEquation\\Program.cs",
+              "RelativeToolTip": "QuadraticEquation\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-14T07:16:41.745Z",
