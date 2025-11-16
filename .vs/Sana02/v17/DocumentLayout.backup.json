@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\Acer\\source\\repos\\Sana02\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{39CB0F96-AFD3-43E6-9D24-FE57CD713F4D}|While\\While.csproj|c:\\users\\acer\\source\\repos\\sana02\\while\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39CB0F96-AFD3-43E6-9D24-FE57CD713F4D}|While\\While.csproj|solutionrelative:while\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{BB465607-0ACA-45FF-8519-D99991927D1D}|SwitchValues\\SwitchValues.csproj|c:\\users\\acer\\source\\repos\\sana02\\switchvalues\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{BB465607-0ACA-45FF-8519-D99991927D1D}|SwitchValues\\SwitchValues.csproj|solutionrelative:switchvalues\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -28,18 +32,30 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\Sana02\\SwitchValues\\Program.cs",
-              "RelativeDocumentMoniker": "SwitchValues\\Program.cs",
-              "ToolTip": "C:\\Users\\Acer\\source\\repos\\Sana02\\SwitchValues\\Program.cs*",
-              "RelativeToolTip": "SwitchValues\\Program.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAOAAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\Sana02\\While\\Program.cs",
+              "RelativeDocumentMoniker": "While\\Program.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\Sana02\\While\\Program.cs*",
+              "RelativeToolTip": "While\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-15T16:06:43.221Z",
+              "WhenOpened": "2025-11-15T16:11:54.912Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\Sana02\\SwitchValues\\Program.cs",
+              "RelativeDocumentMoniker": "SwitchValues\\Program.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\Sana02\\SwitchValues\\Program.cs",
+              "RelativeToolTip": "SwitchValues\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T16:06:43.221Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\Sana02\\PointsAverage\\Program.cs",
               "RelativeDocumentMoniker": "PointsAverage\\Program.cs",
@@ -47,12 +63,11 @@
               "RelativeToolTip": "PointsAverage\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-15T15:56:23.085Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-15T15:56:23.085Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\Sana02\\QuadraticEquation\\Program.cs",
               "RelativeDocumentMoniker": "QuadraticEquation\\Program.cs",

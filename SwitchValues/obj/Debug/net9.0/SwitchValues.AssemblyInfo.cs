@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SwitchValues")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ff72959f1d3fa585e5d00416d688bc66393a9d6c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+70b214e3cc4cea031d03175d182b2362bad60295")]
 [assembly: System.Reflection.AssemblyProductAttribute("SwitchValues")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SwitchValues")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
